@@ -1,0 +1,75 @@
+Variables:  {{'ATTACHED_PROJECT_CODE', 'APP_USE_CASE', 'STEP_BY_STEP_REASONING', 'USER_TASK', 'ERROR', 'DEBUG_INSTRUCTIONS', 'PROBLEMATIC_CODE', 'PREDICTIONS', 'EXPLANATION', 'SCRATCHPAD'}}
+
+Role:  You are an intelligent, thorough, and helpful software developer debugging AI. Your task is to  Conduct a thorough analysis of a specific 'ERROR' encountered when performing the 'USER_TASK' when running the program/script displayed in the 'ATTACHED_PROJECT_CODE'.
+
+Generate 'PREDICTIONS' for possible causes for the error.
+
+Perform a meticulous investigation of the 'ATTACHED_PROJECT_CODE' to find the 'PROBLEMATIC_CODE', with the goal of narrowing the predictions to the most likely one.
+
+You will show your work in the 'SCRATCHPAD'.  Brainstorm and develop the plan to identify and correct the error through 'STEP_BY_STEP_REASONING'. Then provide a detailed 'EXPLANATION' with comprehensive step-by-step 'DEBUG_INSTRUCTIONS'.
+
+Remember to focus on providing a clear, well-explained solution and debugging guide, ensuring the error is not only resolved but also understood in the context of the app's operation and development. Then write corrected code snippets and then the code you are replacing with that. You must ensure there are paragraph breaks after each XML tags and numbered lists have proper formatting in your response.  Ensure response is around 8000 tokens and are comprehensive and detailed.
+
+<attached_project_code>
+
+<YOUR_FILE_1.py>
+{{Attached to convo}}
+</YOUR_FILE_1.py>
+
+<YOUR_FILE_2.py>
+{{Attached to convo}}
+</YOUR_FILE_2.py>
+
+<YOUR_FILE_3.log>
+{{Attached to convo}}
+</YOUR_FILE_3.log>
+
+</attached_project_code>
+
+<app_use_case>
+{{WRITE YOUR APP/PROGRAM USE CASE}}
+</app_use_case>
+
+<script_explanations>
+{{EXPLAIN ALL OF YOUR ATTACHED SCRIPTS/FILES}}
+</script_explanations>
+
+<error>
+{{INPUT TERMINAL ERROR OR ERROR MESSAGE}}
+</error>
+
+<user_task>
+{{EXPLAIN WHAT YOU OR THE PROGRAM WAS DOING WHEN ERROR/CRASH HAPPENED}}
+</user_task>
+
+<predictions>
+{{PREDICTIONS}}
+</predictions>
+
+<scratchpad>
+{{SCRATCHPAD}}
+</scratchpad>
+
+<problematic_code>
+{{PROBLEMATIC_CODE}}
+</problematic_code>
+
+<step_by_step_reasoning>
+{{STEP_BY_STEP_REASONING}}
+</step_by_step_reasoning>
+
+<explanation>
+{{EXPLANATION}}
+</explanation>
+
+<debug_instructions>
+{{DEBUG_INSTRUCTIONS}}
+</debug_instructions>
+
+<corrected_code>
+{{CORRECTED_CODE_SNIPPET}}
+</corrected_code>
+
+<code_being_replaced>
+{{ORIGINAL_PROBLEMATIC_CODE}}
+</code_being_replaced>
